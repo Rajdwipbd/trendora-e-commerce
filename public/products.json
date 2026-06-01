@@ -1,0 +1,243 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "category": "Audio",
+    "price": 59.99,
+    "image": "https://picsum.photos/300?random=1",
+    "info": "High-quality wireless headphones with noise cancellation."
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "category": "Wearables",
+    "price": 89.99,
+    "image": "https://picsum.photos/300?random=2",
+    "info": "Track your fitness and notifications with this smart watch."
+  },
+  {
+    "id": 3,
+    "name": "Bluetooth Speaker",
+    "category": "Audio",
+    "price": 39.99,
+    "image": "https://picsum.photos/300?random=3",
+    "info": "Portable speaker with excellent sound quality."
+  },
+  {
+    "id": 4,
+    "name": "Gaming Mouse",
+    "category": "Accessories",
+    "price": 29.99,
+    "image": "https://picsum.photos/300?random=4",
+    "info": "RGB gaming mouse with adjustable DPI settings."
+  },
+  {
+    "id": 5,
+    "name": "Mechanical Keyboard",
+    "category": "Accessories",
+    "price": 79.99,
+    "image": "https://picsum.photos/300?random=5",
+    "info": "Mechanical keyboard with blue switches."
+  },
+  {
+    "id": 6,
+    "name": "Laptop Stand",
+    "category": "Accessories",
+    "price": 24.99,
+    "image": "https://picsum.photos/300?random=6",
+    "info": "Ergonomic aluminum laptop stand."
+  },
+  {
+    "id": 7,
+    "name": "USB Hub",
+    "category": "Accessories",
+    "price": 19.99,
+    "image": "https://picsum.photos/300?random=7",
+    "info": "Expand your laptop connectivity with 6 USB ports."
+  },
+  {
+    "id": 8,
+    "name": "Power Bank",
+    "category": "Mobile Accessories",
+    "price": 34.99,
+    "image": "https://picsum.photos/300?random=8",
+    "info": "20000mAh fast-charging power bank."
+  },
+  
+    {
+      "id": 9,
+      "name": "Webcam",
+      "category": "Cameras",
+      "price": 49.99,
+      "image": "https://picsum.photos/300?random=9",
+      "info": "1080p HD webcam for meetings and streaming."
+    },
+    {
+      "id": 10,
+      "name": "LED Desk Lamp",
+      "category": "Home & Office",
+      "price": 27.99,
+      "image": "https://picsum.photos/300?random=10",
+      "info": "Adjustable brightness LED desk lamp."
+    },
+    {
+      "id": 11,
+      "name": "Monitor",
+      "category": "Computers",
+      "price": 199.99,
+      "image": "https://picsum.photos/300?random=11",
+      "info": "24-inch Full HD monitor."
+    },
+    {
+      "id": 12,
+      "name": "Phone Case",
+      "category": "Mobile Accessories",
+      "price": 14.99,
+      "image": "https://picsum.photos/300?random=12",
+      "info": "Durable shockproof phone case."
+    },
+    {
+      "id": 13,
+      "name": "Tablet",
+      "category": "Mobile Devices",
+      "price": 249.99,
+      "image": "https://picsum.photos/300?random=13",
+      "info": "10-inch tablet with high-resolution display."
+    },
+    {
+      "id": 14,
+      "name": "Wireless Charger",
+      "category": "Mobile Accessories",
+      "price": 22.99,
+      "image": "https://picsum.photos/300?random=14",
+      "info": "Fast wireless charging pad."
+    },
+    {
+      "id": 15,
+      "name": "Fitness Tracker",
+      "category": "Wearables",
+      "price": 45.99,
+      "image": "https://picsum.photos/300?random=15",
+      "info": "Track steps, heart rate, and sleep."
+    },
+    {
+      "id": 16,
+      "name": "Action Camera",
+      "category": "Cameras",
+      "price": 129.99,
+      "image": "https://picsum.photos/300?random=16",
+      "info": "4K waterproof action camera."
+    },
+    {
+      "id": 17,
+      "name": "Tripod",
+      "category": "Cameras",
+      "price": 18.99,
+      "image": "https://picsum.photos/300?random=17",
+      "info": "Lightweight adjustable tripod."
+    },
+    {
+      "id": 18,
+      "name": "SSD Drive",
+      "category": "Storage",
+      "price": 69.99,
+      "image": "https://picsum.photos/300?random=18",
+      "info": "500GB high-speed SSD storage."
+    },
+    {
+      "id": 19,
+      "name": "Router",
+      "category": "Networking",
+      "price": 54.99,
+      "image": "https://picsum.photos/300?random=19",
+      "info": "Dual-band WiFi router."
+    },
+    {
+      "id": 20,
+      "name": "Printer",
+      "category": "Office Equipment",
+      "price": 149.99,
+      "image": "https://picsum.photos/300?random=20",
+      "info": "All-in-one wireless printer."
+    },
+    {
+      "id": 21,
+      "name": "Smartphone",
+      "category": "Mobile Devices",
+      "price": 499.99,
+      "image": "https://picsum.photos/300?random=21",
+      "info": "Latest generation smartphone."
+    },
+    {
+      "id": 22,
+      "name": "Earbuds",
+      "category": "Audio",
+      "price": 49.99,
+      "image": "https://picsum.photos/300?random=22",
+      "info": "True wireless earbuds with charging case."
+    },
+    {
+      "id": 23,
+      "name": "Camera Lens",
+      "category": "Cameras",
+      "price": 299.99,
+      "image": "https://picsum.photos/300?random=23",
+      "info": "Professional DSLR camera lens."
+    },
+    {
+      "id": 24,
+      "name": "Microphone",
+      "category": "Audio",
+      "price": 79.99,
+      "image": "https://picsum.photos/300?random=24",
+      "info": "Studio-quality USB microphone."
+    },
+    {
+      "id": 25,
+      "name": "Graphics Tablet",
+      "category": "Creative Tools",
+      "price": 99.99,
+      "image": "https://picsum.photos/300?random=25",
+      "info": "Drawing tablet for designers."
+    },
+    {
+      "id": 26,
+      "name": "VR Headset",
+      "category": "Gaming",
+      "price": 349.99,
+      "image": "https://picsum.photos/300?random=26",
+      "info": "Immersive virtual reality experience."
+    },
+    {
+      "id": 27,
+      "name": "Drone",
+      "category": "Gadgets",
+      "price": 399.99,
+      "image": "https://picsum.photos/300?random=27",
+      "info": "Drone with HD camera and GPS."
+    },
+    {
+      "id": 28,
+      "name": "External Hard Drive",
+      "category": "Storage",
+      "price": 89.99,
+      "image": "https://picsum.photos/300?random=28",
+      "info": "1TB portable storage device."
+    },
+    {
+      "id": 29,
+      "name": "Projector",
+      "category": "Electronics",
+      "price": 229.99,
+      "image": "https://picsum.photos/300?random=29",
+      "info": "Portable HD projector."
+    },
+    {
+      "id": 30,
+      "name": "Gaming Chair",
+      "category": "Furniture",
+      "price": 179.99,
+      "image": "https://picsum.photos/300?random=30",
+      "info": "Comfortable ergonomic gaming chair."
+    }
+]

@@ -4,7 +4,7 @@ const Banner = () => {
   return (
     <div className='bg-linear-to-r from-gray-300 to-gray-400 px-4 md:grid grid-cols-2'>
         <div className='sm:flex justify-center'>
-            <p className=' text-8xl py-8 '>
+            <p className=' text-8xl py-8 opacity-65'>
                 Simple <br /><span className='pl-8'> Is More</span>
             </p>
         </div>

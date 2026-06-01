@@ -1,24 +1,31 @@
 import React from 'react'
 
-const Card = () => {
+const Card = ({product}) => {
   return (
-    <div>
-        
-        <div className="card bg-base-100 w-96 shadow-sm">
+    <div className="card bg-base-100 h-full shadow-sm">
   <figure>
-    <img
-      src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
-      alt="Shoes" />
+    <img className='rounded'
+      src={product.image}
+      alt="Img" />
   </figure>
-  <div className="card-body">
-    <h2 className="card-title">Card Title</h2>
-    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
-    <div className="card-actions justify-end">
-      <button className="btn btn-primary">Buy Now</button>
+  <div className="card-actions justify-start my-2">
+      <div className="badge badge-outline mx-2">{product.category}</div>
+      
     </div>
+  <div className="card-body">
+    <h2 className="card-title">
+     {product.name}
+      <div className="badge badge-secondary">NEW</div>
+    </h2>
+    <p>{product.info}</p>
+    <p>Price: {product.price}</p>
+    
+  </div>
+  <div className='flex justify-between mx-2'>
+    <button>Fav Icon</button>
+    <button className='flex justify-end'><span className='bg-blue-500 px-1 rounded m-2'>Add to Card</span></button>
   </div>
 </div>
-    </div>
   )
 }
 

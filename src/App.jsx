@@ -3,6 +3,7 @@ import Card from './components/Card'
 import Navbar from './components/Navbar'
 import Banner from './components/Banner'
 import { useEffect, useState } from 'react'
+import Footer from './page/Footer'
 
 function App() {
   const [myProducts,setMyProducts]=useState([]);
@@ -33,6 +34,7 @@ function App() {
           }
          </section>
       </main>
+      <Footer/>
     </div>
    
     

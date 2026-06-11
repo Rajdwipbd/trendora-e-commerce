@@ -107,7 +107,9 @@ function App() {
   </div>
 </section>
 
-        <section className="grid md:grid-cols-3 gap-4 mx-4">
+        <section>
+          <p className='text-2xl text-center underline my-2'>My product</p>
+          <section className="grid md:grid-cols-3 gap-4 mx-4">
           {filteredProducts.map((product) => (
             <Card
               key={product.id}
@@ -116,6 +118,7 @@ function App() {
               handleDetails={handleDetails}
             />
           ))}
+        </section>
         </section>
 
       </main>

@@ -70,7 +70,7 @@ const Navbar = ({
           </div>
         </div>
 
-        <div className="card card-compact dropdown-content bg-base-100 z-10 mt-3 w-72 sm:w-52 shadow">
+        <div className="card card-compact dropdown-content bg-base-100 z-10 mt-3 w-72 shadow right-0">
           <div className="card-body">
             <span className="text-lg font-bold">
               {cartData.length}

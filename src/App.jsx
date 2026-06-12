@@ -93,6 +93,7 @@ function App() {
        <section className="hidden md:w-2/5 md:block sticky top-20 self-start">
   <FilterSection handleFilter={handleFilter} />
   <br />
+
   <div className='mx-2'>
     <fieldset className="fieldset">
       <legend className="fieldset-legend">Category</legend>
@@ -105,6 +106,7 @@ function App() {
       <span className="label">Optional</span>
     </fieldset>
   </div>
+  
 </section>
 
         <section>

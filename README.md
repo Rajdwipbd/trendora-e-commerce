@@ -1,5 +1,5 @@
-<img width="373" height="665" alt="Screenshot (16)" src="https://github.com/user-attachments/assets/2f1ec98b-e510-48e3-852f-e9555415beb1" />
 <img width="1917" height="916" alt="Screenshot (15)" src="https://github.com/user-attachments/assets/f58a641d-0a86-45ea-b11d-26d94ed07a26" />
+<img width="373" height="665" alt="Screenshot (16)" src="https://github.com/user-attachments/assets/2f1ec98b-e510-48e3-852f-e9555415beb1" />
 # Trendora
 
 ## Project Overview
